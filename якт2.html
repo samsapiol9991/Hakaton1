@@ -1,0 +1,211 @@
+!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Туры по Мегино-Кангаласскому улусу — Якутия</title>
+<style>
+  :root{
+    --ice:#e8f1f7; --river:#2f83b0; --taiga:#F86C37; --sand:#e6cf9c;
+    --ink:#1c2b33; --muted:#5b6f7a;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--ice);line-height:1.55}
+  header{background:linear-gradient(135deg,var(--taiga),var(--river));color:#F86C37; padding:165px 82px 80px;text-align:center}
+  header h1{font-size:clamp(1.6rem,4vw,2.6rem);letter-spacing:.02em;margin-bottom:10px}
+  header p{font-size:clamp(.95rem,2.2vw,1.15rem);max-width:640px;margin:0 auto;opacity:.92}
+  nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:22px}
+  nav a{color:#e8f1f7;text-decoration:none;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:7px 18px;font-size:.9rem;background:rgba(255,255,255,.08);transition:.2s}
+  nav a:hover{background:#fff;color:var(--taiga)}
+  main{max-width:1000px;margin:0 auto;padding:40px 20px 80px}
+  section{background:#fff;border-radius:16px;padding:28px 26px;margin-bottom:26px;box-shadow:0 6px 22px rgba(28,43,51,.07)}
+  h2{font-size:1.5rem;margin-bottom:6px;color:var(--taiga)}
+  .lede{color:var(--muted);font-size:.98rem;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:18px}
+  .card{border:1px solid #dde6ec;border-radius:12px;padding:18px;background:var(--ice);transition:.2s}
+  .card:hover{border-color:var(--river);transform:translateY(-2px)}
+  .card h3{font-size:1.12rem;color:var(--river);margin-bottom:6px}
+  .tag{display:inline-block;font-size:.78rem;color:var(--taiga);background:var(--sand);border-radius:999px;padding:3px 10px;margin:6px 4px 0 0}
+  .price{font-weight:700;color:var(--taiga);margin-top:10px}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.92rem}
+  th,td{border:1px solid #dde6ec;padding:10px 12px;text-align:left;vertical-align:top}
+  th{background:var(--taiga);color:#f4f8fb}
+  tr:nth-child(even) td{background:#f5f9fb}
+  .btn{display:inline-block;margin-top:14px;background:var(--river);color:#fff;text-decoration:none;border-radius:10px;padding:11px 22px;font-weight:600;transition:.2s}
+  .btn:hover{background:var(--taiga)}
+  details{border:1px solid #dde6ec;border-radius:10px;padding:14px 16px;margin:10px 0;background:#fbfdfd}
+  summary{cursor:pointer;font-weight:600;color:var(--river)}
+  footer{text-align:center;color:var(--muted);font-size:.85rem;padding:30px 20px;border-top:1px solid #dde6ec;background:#fff}
+  @media(max-width:560px){nav a{font-size:.8rem;padding:6px 14px}}
+
+  /* Виджет карты Мегино-Кангаласского улуса */
+  .map-widget{background:#fff;border-radius:16px;padding:28px 26px;margin-bottom:26px;box-shadow:0 6px 22px rgba(28,43,51,.07)}
+  .map-widget h2{color:var(--taiga)}
+  .map-widget .lede{color:var(--muted)}
+  .map-frame{width:100%;height:360px;border:0;border-radius:12px;background:#f4f8fb;margin:16px 0;display:block}
+  .map-points{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:18px}
+  .map-points .card{background:var(--ice)}
+  .map-points .card h3{color:var(--river);font-size:1.1rem;margin-bottom:6px}
+  .map-points .tag{background:var(--sand);color:var(--taiga)}
+  .map-points .btn{margin-top:12px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Мегино-Кангаласский улус</h1>
+  <p>Туры и маршруты по центральной Якутии: Майя и Нижний Бестях, озеро Абалах, «Тамма», тропы Манчаары и праздник Ысыах.</p>
+  <nav>
+    <a href="#tur">Туры</a>
+    <a href="#mesta">Места</a>
+    <a href="#marshruty">Маршруты</a>
+    <a href="#mapa">Карта</a>
+    <a href="#ceny">Цены</a>
+    <a href="#info">Как добраться</a>
+  </nav>
+</header>
+
+<main>
+<section id="tur">
+  <h2>Туры</h2>
+  <p class="lede">Три готовых формата: от одного дня до недели. Сезон сплава — июнь–август.</p>
+  <div class="tour-grid">
+    <article class="tour-card" data-url="#zayavka">
+      <img alt="Озеро Абалах" class="tour-img" id="01a21b2a-f748-70dc-9a2f-325ac4b5782e">
+      <span class="tour-badge">90 000 бонусов</span>
+      <div class="tour-body">
+        <h3 class="tour-title">Выходные на Абалахе</h3>
+        <div class="tour-tags"><span class="tag">2 дня / 1 ночь</span><span class="tag">июнь–август</span></div>
+        <p>Озеро Абалах — термокарстовое солёное озеро с лечебными грязями, ~100 км от Якутска.</p>
+        <div class="price-row"><span class="price-old">8 000 ₽</span><span class="price-new">от 6 000 ₽ / чел.</span></div>
+        <a href="#zayavka" class="tour-btn">Оставить заявку</a>
+      </div>
+    </article>
+    <article class="tour-card" data-url="#zayavka">
+      <img alt="Тропы Манчаары" class="tour-img" id="01a21b2a-f750-7562-bc1b-d520ea138c59">
+      <span class="tour-badge">90 000 бонусов</span>
+      <div class="tour-body">
+        <h3 class="tour-title">По тропам легендарного Манчаары</h3>
+        <div class="tour-tags"><span class="tag">3 дня</span><span class="tag">этнография</span></div>
+        <p>Исторические места Томтора, музей улуса, пешие выходы + авто.</p>
+        <div class="price-row"><span class="price-old">12 500 ₽</span><span class="price-new">от 9 500 ₽ / чел.</span></div>
+        <a href="#zayavka" class="tour-btn">Оставить заявку</a>
+      </div>
+    </article>
+    <article class="tour-card" data-url="#zayavka">
+      <img alt="Центральная Якутия" class="tour-img" id="01a21b2a-f74d-7120-b0fe-4c7fef082285">
+      <span class="tour-badge">90 000 бонусов</span>
+      <div class="tour-body">
+        <h3 class="tour-title">Семь дней центральной Якутии</h3>
+        <div class="tour-tags"><span class="tag">7 дней / 6 ночей</span><span class="tag">комби-тур</span></div>
+        <p>Коневодческие базы, музеи, Ленские столбы, оленеводческое хозяйство. Группа 4–18 чел.</p>
+        <div class="price-row"><span class="price-old">60 000 ₽</span><span class="price-new">от 48 000 ₽ / чел.</span></div>
+        <a href="#zayavka" class="tour-btn">Оставить заявку</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="tur">
+  <h2>Туры</h2>
+  <p class="lede">Три готовых формата: от одного дня до недели. Сезон сплава и водных прогулок — июнь–август, зимой — коневодческие базы и Ысыах в конце июня.</p>
+  <div class="grid">
+    <div class="card">
+      <h3>Выходные на Абалахе</h3>
+      <span class="tag">2 дня / 1 ночь</span><span class="tag">июнь–август</span>
+      <p>Озеро Абалах — термокарстовое солёное озеро с лечебными грязями, ~100 км от Якутска, особо охраняемая территория с 1994 года. Купание, грязи, вечер у костра.</p>
+      <div class="price">от 6 000 ₽ / чел.</div>
+      <a class="btn" href="#zayavka">Оставить заявку</a>
+    </div>
+    <div class="card">
+      <h3>«По тропам легендарного Манчаары»</h3>
+      <span class="tag">3 дня</span><span class="tag">этнография</span>
+      <p>Исторические места Томтора, топонимы, связанные с героем Василием Манчаары (1830–1840-е гг.), музей и этнографические объекты улуса. Пешие выходы + авто.</p>
+      <div class="price">от 9 500 ₽ / чел.</div>
+      <a class="btn" href="#zayavka">Оставить заявку</a>
+    </div>
+    <div class="card">
+      <h3>Семь дней центральной Якутии</h3>
+      <span class="tag">7 дней / 6 ночей</span><span class="tag">комби-тур</span>
+      <p>Мегино-Кангаласский и соседние улусы: коневодческая база в Мегино-Кангаласском районе, музей в Майе, Ленские столбы, оленеводческое хозяйство. Группа 4–18 чел.</p>
+      <div class="price">от 48 000 ₽ / чел.</div>
+      <a class="btn" href="#zayavka">Оставить заявку</a>
+    </div>
+  </div>
+</section>
+
+<section id="mesta">
+  <h2>Что посмотреть</h2>
+  <p class="lede">Главные точки улуса — от районного центра до охраняемых природных территорий.</p>
+  <div class="grid">
+    <div class="card"><h3>Майя</h3><p>Центр улуса (перенос центра в Нижний Бестях принят законом 2007 г.). Мегино-Кангаласский краеведческий музей им. Р.Г. Васильева — история улуса, декоративно-прикладное искусство XVIII–XIX вв., работы современных мастеров.</p></div>
+    <div class="card"><h3>Нижний Бестях</h3><p>Посёлок на берегу Лены. Мемориальный комплекс к 70-летию Победы; удобная точка старта водных маршрутов по рукавам Лены.</p></div>
+    <div class="card"><h3>Озеро Абалах</h3><p>Солёное озеро с лечебными грязями, 1,05 тыс. га охраняемой территории. Купальный сезон — июль (+17…+18 °C средняя).</p></div>
+    <div class="card"><h3>Озёра Тюнгюлю и Балыктах</h3><p>Крупные озёра улуса — рыбалка, прогулки, места для стоянок на маршрутах выходного дня.</p></div>
+    <div class="card"><h3>Резерват «Тамма»</h3><p>Особо охраняемая природная территория республиканского значения, 233 тыс. га — тайга, река Тамма, родники Уеруу и Суллар.</p></div>
+    <div class="card"><h3>Родник Муустаах тарын</h3><p>Памятник природы республиканского значения у с. Рассолода (статус с 1980 г.).</p></div>
+    <div class="card"><h3>Памятник Ф.К. Попову</h3><p>Бюст Герою Советского Союза в с. Сымах (Батаринский наслег) и в сквере Памяти в Майе.</p></div>
+  </div>
+</section>
+
+<section id="marshruty">
+  <h2>Маршруты</h2>
+  <p class="lede">Три варианта под разный формат — от лёгкого дня до сплава второй категории.</p>
+  <table>
+    <tr><th>Маршрут</th><th>Длительность</th><th>Формат</th><th>Что в программе</th><th>Сезон</th></tr>
+    <tr><td>Абалах + озёра Тюнгюлю</td><td>2 дня / 1 ночь</td><td>авто + ночёвка</td><td>Грязи и купание Абалаха, вечер на Тюнгюлю, рыбалка утром</td><td>июнь–август</td></tr>
+    <tr><td>Река Синяя (экотуризм центральных улусов)</td><td>11 дней</td><td>сплав, 2 к.с., ~100 км</td><td>Наскальные сцены охоты на лося в устье Синей, финиш в с. Синск на Лене; группа до 14 чел.</td><td>июнь–август</td></tr>
+  </table>
+  <details>
+    <summary>Что взять с собой (сплав и походы)</summary>
+    Тёплая одежда и дождевик (резко-континентальный климат, ночью холодно даже в июле), средства от насекомых и солнца, запас воды и питания на день, закрытая обувь для стоянок. Вход на отдельные объекты (например, Ленские столбы) оплачивается отдельно — ~300 ₽ взрослый, дети бесплатно.
+  </details>
+</section>
+
+<!-- Виджет карты Мегино-Кангаласского улуса -->
+<section id="mapa" class="map-widget">
+  <h2>Карта улуса</h2>
+  <p class="lede">Главные точки на одной карте: Майя, Нижний Бестях, озеро Абалах, резерват «Тамма», река Синяя.</p>
+  <iframe
+    class="map-frame"
+    src="https://yandex.ru/map-widget/v1/?ll=130.35,60.40&amp;z=9&amp;pt=130.35,60.40,pm2rdm~130.55,60.20,pm2blm~130.10,60.55,pm2gnm"
+    width="100%" height="360" frameborder="0" allowfullscreen loading="lazy"></iframe>
+  <div class="map-points">
+    <div class="card"><h3>Майя</h3><span class="tag">центр улуса</span><p>Краеведческий музей им. Р.Г. Васильева, отправная точка маршрутов.</p><a class="btn" href="#zayavka">Оставить заявку</a></div>
+    <div class="card"><h3>Озеро Абалах</h3><span class="tag">~100 км от Якутска</span><p>Солёное озеро, лечебные грязи. Сезон — июнь–август.</p><a class="btn" href="#zayavka">Оставить заявку</a></div>
+    <div class="card"><h3>Река Синяя</h3><span class="tag">сплав 2 к.с.</span><p>11 дней, ~100 км. Наскальные сцены охоты на лося.</p><a class="btn" href="#zayavka">Оставить заявку</a></div>
+  </div>
+</section>
+
+<section id="ceny">
+  <h2>Цены и ориентиры</h2>
+  <p class="lede">Порядок цен по рынку Якутии на 2026 г. — от однодневных сплавов до недельных туров.</p>
+  <table>
+    <tr><th>Позиция</th><th>Ориентир</th><th>Примечание</th></tr>
+    <tr><td>Сплав 1 день (Хатассы — Якутск)</td><td>2 500 ₽/чел.</td><td>водный формат, без ночёвки</td></tr>
+    <tr><td>Поход 2 дня с палаткой</td><td>3 000 ₽/чел.</td><td>Табагинский мыс — Якутск</td></tr>
+    <tr><td>Тур «две жемчужины» (3 дня / 2 ночи)</td><td>10 000–12 500 ₽/чел.</td><td>при 2-местном размещении, со скидкой</td></tr>
+    <tr><td>Недельный тур по Якутии</td><td>от ~48 000 ₽/чел.</td><td>4–18 чел., 7 дней / 6 ночей</td></tr>
+    <tr><td>Турбаза «Курулуур» (вход)</td><td>200 ₽ взр. / 100 ₽ дет.</td><td>Хангаласский улус, по пути</td></tr>
+    <tr><td>Дом рыбака (Кангаласский мыс)</td><td>5 000–25 000 ₽/сутки</td><td>за дом, целиком</td></tr>
+  </table>
+</section>
+
+<section id="info">
+  <h2>Как добраться и когда ехать</h2>
+  <p class="lede">Улус — на юге Якутии, западная граница по рукавам Лены; от Якутска до Майи и Нижнего Бестяха — автодорога, дальше переправа на моторной лодке.</p>
+  <ul style="margin:14px 0 0 20px">
+    <li><strong>Лучшее время:</strong> июнь–август для воды и сплавов (Синяя вскрывается во второй половине мая, замерзает во второй половине октября); конец июня — Ысыах в «Орто Дойду» и наслегах.</li>
+    <li><strong>Зимой:</strong> коневодческие базы Мегино-Кангаласского района, −41…−42 °C в январе — нужна экипировка на −45 °C.</li>
+    <li><strong>Дорога:</strong> Якутск → Нижний Бестях (переправа), далее Майя, Томтор, Техтюр; до Ленских столбов — лодкой от с. Тумул.</li>
+    <li><strong>Техтюр:</strong> ~40 охраняемых мест, озёра Сугуннаах, Табыктаах, Мукулук, Багаччах; «Сафари», праздники Ысыах и Танха; иностранцев интересуют Швейцария, Германия, Франция, Япония, США.</li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <p>Туры по Мегино-Кангаласскому улусу · сезон июнь–август · заявки — в чате</p>
+</footer>
+
+</body>
+</html>
